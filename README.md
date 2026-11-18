@@ -21,13 +21,13 @@ AirTouch is a computer-vision-based touchless mouse control system that enables 
 
 | Gesture | Action | Description |
 |---|---|---|
-| **POINT** | Move Cursor / Scroll | Index finger extended; tracks cursor movement and vertical scrolling. |
-| **PINCH** | Left Click | Thumb and index tips brought together; triggers exactly one left click. |
-| **TWO FINGERS** | Right Click | Index and middle fingers extended (Peace Sign); triggers a single right click. |
-| **THREE FINGERS** | Double Click | Index, middle, and ring fingers extended; triggers a single double click. |
-| **PINCH → FIST** | Drag & Drop | Pinch to arm drag, close into fist to hold left mouse button, open hand to drop. |
-| **OPEN PALM** | Pause | All fingers extended; pauses mouse tracking safely. |
-| **FIST** | Idle | All fingers curled inward; idle state with no mouse actions. |
+| **POINT** | Move Cursor / Scroll | Index finger extended; tracks cursor movement and vertical scrolling.
+| **PINCH** | Left Click | Thumb and index tips brought together; triggers exactly one left click.
+| **TWO FINGERS** | Right Click | Index and middle fingers extended (Peace Sign); triggers a single right click.
+| **THREE FINGERS** | Double Click | Index, middle, and ring fingers extended; triggers a single double click.
+| **PINCH → FIST** | Drag & Drop | Pinch to arm drag, close into fist to hold left mouse button, open hand to drop.
+| **OPEN PALM** | Pause | All fingers extended; pauses mouse tracking safely.
+| **FIST** | Idle | All fingers curled inward; idle state with no mouse actions.
 
 ## Technology Stack
 
