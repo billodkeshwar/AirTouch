@@ -266,7 +266,6 @@ def main():
         min_detection_confidence=0.7,
         min_tracking_confidence=0.5
     )
-
     # 3. Get monitor screen dimensions for coordinate mapping
     try:
         screen_w, screen_h = pyautogui.size()
