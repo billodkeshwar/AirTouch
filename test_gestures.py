@@ -522,7 +522,7 @@ def test_four_to_three_transition():
     sim.step("DOUBLE CLICK")
     sim.step("DOUBLE CLICK")
 
-    # Return to POINT neutral
+    # Return to POINT Neutral
     for _ in range(10):
         sim.step("POINT")
 
