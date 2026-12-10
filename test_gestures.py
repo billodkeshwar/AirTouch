@@ -122,7 +122,6 @@ class StateMachineSimulator:
                             self.action_lock = None
             else:
                 self.neutral_confirm_frames = 0
-
             # Release tracking
             if stable_gesture != "PINCH":
                 self.pinch_confirm_frames = 0
