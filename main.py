@@ -6,7 +6,6 @@ from collections import Counter, deque
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(line_buffering=True)
-
 # Suppress background logging and deprecation warnings from TensorFlow and Protobuf
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
 os.environ['GLOG_minloglevel'] = '2'
